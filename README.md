@@ -33,6 +33,8 @@ A web-browser for tvOS.
 ### [iDeveloper Guru](https://itunes.apple.com/us/app/ideveloper-guru/id1233858865)
 The Best Videos for iDevices Development!
 And not only for beginners.
+### [RAYN Weather](https://github.com/qh-work/RAYN)
+A native SwiftUI weather app for Apple TV with live forecasts, radar, air quality, astronomy, and optional marine conditions.
 
 ## Resources
 
